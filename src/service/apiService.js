@@ -2,7 +2,7 @@
 import axios from "axios";
 
 const API = axios.create({
-    baseURL: "http://localhost:5000"
+    baseURL: "https://capstoneprojectpart1.onrender.com"
 });
 
 export const registerUser = (data) =>
@@ -25,4 +25,3 @@ export const deleteMedicine = (id) =>
 
 export const markMedicineTaken = (id) =>
     API.patch(`/medicines/${id}/taken`);
-
